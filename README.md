@@ -17,7 +17,7 @@
        |      |--- 📦 USB 机械硬盘盒 (WD 2TB)
        |
        +--- [🛡️ VM 1: iStoreOS] (全屋网络大脑 / 软路由)
-       |      |--- 🌍 [WAN] ---> 绑定 nic0，负责 PPPoE 拨号
+       |      |--- 🌍 [WAN] ---> 直通 nic0，负责 PPPoE 拨号
        |      |--- 🏠 [LAN] ---> 桥接 vmbr0 (接管 nic1 - nic5)
        |      |--- 🛠️ [服务] ---> ⚡ OpenClash (全屋分流) / 🍀 Lucky (反代与 DDNS)
        |
